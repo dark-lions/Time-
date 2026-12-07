@@ -1,0 +1,18 @@
+FIXED OFFLINE TIMETABLE FILES
+
+Upload/replace these five files in the ROOT of your GitHub repository:
+- index.html
+- manifest.webmanifest
+- sw.js
+- icon-192.png
+- icon-512.png
+
+Important:
+1. Remove or stop using the old timetable-webapp.html file. The home page is now index.html.
+2. Commit the changes to the main branch.
+3. Wait for GitHub Pages to deploy, then open https://dark-lions.github.io/Time/ while online.
+4. Leave the page open for a few seconds so the new service worker installs and caches the app.
+5. Close the old installed shortcut/app. Open the website in Chrome and install/add it to Home screen again if needed.
+6. Test offline after a successful online load.
+
+All five files must be in the repository root, not inside another folder.
